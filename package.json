@@ -1,0 +1,9 @@
+{
+  "name": "prime-checker",
+  "version": "1.0.0",
+  "description": "An NPM module to check whether a number is prime.",
+  "keywords": ["prime", "number", "checker"],
+  "license": "MIT",
+  "author": "Fatima Rizwan",
+  "type": "commonjs"
+}
